@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>고려대학교의료원 A-CRO 출범 심포지엄</title><style>
+@font-face{font-family:Pretendard;font-weight:400;src:url(assets/fonts/Pretendard-Regular.woff2) format("woff2")}
+@font-face{font-family:Pretendard;font-weight:600;src:url(assets/fonts/Pretendard-SemiBold.woff2) format("woff2")}
+@font-face{font-family:Pretendard;font-weight:800;src:url(assets/fonts/Pretendard-ExtraBold.woff2) format("woff2")}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:Pretendard,"Malgun Gothic",sans-serif;font-weight:400;font-size:15px;line-height:1.75;letter-spacing:-.01em;word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{font-weight:600;line-height:1.35;letter-spacing:-.025em;text-wrap:balance}
+p{text-wrap:pretty}img{display:block;max-width:100%}a{color:inherit;text-decoration:none}ul,ol{list-style:none}
+button,input,textarea{font:inherit;color:inherit;letter-spacing:inherit}
+time,.n{font-variant-numeric:tabular-nums}
+:focus-visible{outline:2px solid #960021;outline-offset:3px}
+fieldset{border:0;min-width:0}
+[hidden]{display:none!important}
+.nb{white-space:nowrap}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+:root{--f1:saturate(.85);--f2:saturate(.72) brightness(1.02);--f3:saturate(.85) brightness(1.1);--c:#960021;--g:#C79A59;--ink:#1d1a1b;--mut:#645e60;--line:#e1dedf;--bg:#f4f3f3;--x:max(24px,calc((100vw - 1360px)/2));--col:29.6%}
+body{color:var(--ink);background:#fff}
+.w{width:min(1200px,100% - 48px);margin-inline:auto}
+header{position:sticky;top:0;z-index:9;background:#fff}
+header .h{height:76px;display:flex;align-items:center;padding-inline:var(--x)}
+header img{height:54px;width:auto;margin-left:-10px}
+nav{margin-left:auto;display:flex;gap:34px;font-size:15px}nav a:hover{color:var(--c)}
+.hero{background:var(--c);color:#fff;display:flex;align-items:center;justify-content:space-between;gap:40px;padding:clamp(26px,5vh,46px) var(--x)}
+.hero h1{font-size:clamp(40px,4.5vw,64px);line-height:1.22;letter-spacing:-.04em}
+.go{display:grid;grid-template-columns:auto auto;align-items:center;gap:18px 26px}.go b{font-size:60px;font-weight:600;letter-spacing:-.04em;line-height:1}.go p{font-size:16px}
+.go .btn{grid-column:1/-1;background:#fff;color:var(--c)}.go .btn:hover{background:#f6edee}
+.trio{position:relative;aspect-ratio:5/1}.trio div{position:absolute;top:0;height:100%;width:34.9%;background:50% 50%/cover}
+.trio div:nth-child(1){left:0;clip-path:url(#k1);background-image:url(assets/hero_anam.webp);background-position:100% 50%;filter:var(--f1)}.trio div:nth-child(2){left:32.5%;clip-path:url(#k2);background-image:url(assets/hero_guro.webp);filter:var(--f2)}.trio div:nth-child(3){left:65%;width:35%;clip-path:url(#k3);background-image:url(assets/hero_ansan.webp);filter:var(--f3)}
+.trio span{position:absolute;inset:auto 0 0;padding:44px 24px 12px 30px;color:#fff;font-size:15px;font-weight:600;background:linear-gradient(transparent,rgba(18,20,30,.62))}.trio div:first-child span{padding-left:var(--x)}
+.facts{display:grid;grid-template-columns:32.5% 32.5% 1fr}
+.facts>div{padding:40px 24px 0}.facts>div:first-child{padding-left:var(--x)}
+.facts dt{font-size:14px;color:var(--mut)}.facts dd{font-size:21px;font-weight:600;line-height:1.5;letter-spacing:-.02em;margin-top:6px}
+.facts small{display:block;font-size:14px;font-weight:400;color:var(--mut);margin-top:8px;line-height:1.65;letter-spacing:-.01em}
+.btn{display:block;border:0;font-weight:600;text-align:center;padding:16px 24px;font-size:16px;line-height:1.5;cursor:pointer}
+section{padding-top:136px}
+h2{font-size:34px}
+.two-col{display:grid;grid-template-columns:var(--col) 1fr}
+.greet .t{max-width:700px}.greet .big{text-wrap:balance;font-size:26px;font-weight:600;line-height:1.6;letter-spacing:-.03em}.greet .t p+p{margin-top:22px}.greet .t{font-size:17px;line-height:1.9}.greet .by{font-weight:600;margin-top:30px!important}
+.prog{background:var(--bg);margin-top:120px;padding:104px 0 112px}
+.ph{display:flex;align-items:end;justify-content:space-between;gap:32px}.ph p{color:var(--mut);font-size:14px}
+.pick{display:flex;align-items:center;margin-top:34px}
+.pick button{background:#fff;border:1px solid #cbc5c7;margin-right:-1px;padding:12px 26px;font-size:16px;cursor:pointer;position:relative}.pick button:hover{color:var(--c)}
+.pick [aria-pressed=true]{background:var(--c);border-color:var(--c);color:#fff!important;font-weight:600;z-index:1}
+.pick p{margin-left:26px;font-size:15px;color:var(--mut)}.pick p.on{color:var(--c);font-weight:600}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:20px}
+.two>div{background:#fff;padding:34px 0 20px}
+.two h3{font-size:16px;color:var(--c);display:flex;justify-content:space-between;padding-inline:38px}
+.two ol{margin-top:14px}.two li{display:grid;grid-template-columns:104px 1fr;padding:18px 0 19px;margin-inline:38px;border-top:1px solid var(--line);transition:opacity .2s}
+.two time{font-size:27px;font-weight:600;line-height:1.15;letter-spacing:-.03em;color:var(--c)}
+.two h4{font-size:18px;line-height:1.5}.two li p{font-size:14px;color:var(--mut);margin-top:4px;line-height:1.65}.two em{font-style:normal;color:#7d6233}
+.two p em::before{content:"";display:inline-block;width:1px;height:10px;background:#cfc9ca;margin:0 9px 0 4px}
+.two .open,.two .close,.two .break{padding:9px 0}.two .open h4,.two .close h4,.two .break h4{font-size:15px;font-weight:400}.two .open time,.two .close time,.two .break time{font-size:15px;font-weight:400;color:var(--mut);letter-spacing:0;line-height:1.6}
+.two .open div,.two .close div{display:flex;justify-content:space-between;gap:16px}.two .open p,.two .close p{margin:0;text-align:right}
+.two .tbd h4,.two .tbd time{color:var(--mut)}
+.f li{opacity:.45}.f li.hit{opacity:1;background:#f8f0f1;margin-inline:0;padding-inline:38px;border-color:transparent}
+.way{display:grid;grid-template-columns:50% 1fr;padding:0}
+.pic{position:relative;background:url(assets/gate1.webp) 60% 50%/cover;min-height:780px}
+.pic p{position:absolute;left:0;bottom:0;background:#fff;padding:14px 24px 0 max(24px,calc((100vw - 1200px)/2));font-size:14px;color:var(--mut)}
+.way .txt{padding:104px max(24px,calc((100vw - 1200px)/2)) 0 72px}.ad{margin-top:14px;font-size:16px}
+.route svg{width:100%;height:auto}.route .fl{stroke:#dcd6d8;stroke-width:1.5}.route .ft{font:600 22px Pretendard;fill:#645e60}.route .lb{font:600 21px Pretendard;fill:#1d1a1b}.route .ls{font:400 19px Pretendard;fill:#645e60}.route .p{fill:none;stroke:var(--c);stroke-width:7;stroke-linejoin:round;stroke-linecap:round}.route .p2{stroke:var(--g)}.route .hall{font:600 23px Pretendard;fill:#fff}.route .mb{display:none}
+.route{margin-top:44px}
+.up{margin-top:34px}.up li{padding:13px 0;border-top:1px solid var(--line);line-height:1.6;font-size:15px}.up b{font-weight:600;display:block}.up span{color:var(--mut)}
+.tr{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:64px}.tr>div{border-top:2px solid var(--c);padding-top:18px}.tr h3{font-size:18px}.tr p{margin-top:10px;font-size:15px;color:#3f3a3b}
+.qa div{display:grid;grid-template-columns:290px 1fr;padding:18px 0;border-top:1px solid var(--line)}.qa div:last-child{border-bottom:1px solid var(--line)}.qa dt{font-weight:600}.qa dd{color:#3f3a3b}
+.qa,.rg{font-size:16px}
+.reg .lead{max-width:760px;font-size:17px;line-height:1.8}
+.act{display:flex;align-items:center;gap:16px 28px;flex-wrap:wrap;margin:28px 0 44px}.act .btn{background:var(--c);color:#fff;font-size:18px;padding:20px 56px}.act .btn:hover{background:#750013}.act p{color:var(--c);font-weight:600}
+.rg div{display:grid;grid-template-columns:290px 1fr;padding:15px 0;border-top:1px solid var(--line)}.rg div:last-child{border-bottom:1px solid var(--line)}.rg dt{font-weight:600}.rg dd{color:#3f3a3b}
+.facts .fee{display:block;margin-top:6px;font-weight:600;color:var(--c)}
+.wy{display:grid;grid-template-columns:1fr 1fr;gap:20px 44px}.why h3{font-size:22px;color:var(--c)}.wy ul{margin-top:12px}.wy li{padding:14px 0;border-top:1px solid var(--line);font-size:16px;line-height:1.7}
+.map{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.map a{border:1px solid #cbc5c7;padding:9px 18px;font-size:15px;line-height:1.5}.map a:hover{border-color:var(--c);color:var(--c)}
+@media (max-width:900px){.wy{grid-template-columns:minmax(0,1fr);gap:34px}.map{gap:8px}.map a{flex:1 1 0;padding:10px 4px;text-align:center;white-space:nowrap;font-size:14px}}
+.gift h3{font-size:27px;line-height:1.45;color:var(--c)}.gift .t p{margin-top:12px;font-size:16px;color:#3f3a3b}.gift .pair{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:30px}.gift figure img{width:100%;height:auto}.gift figcaption{margin-top:10px;font-size:15px;color:var(--mut)}
+.go .gf{grid-column:1/-1;font-size:15px;margin-top:-4px}.go .gf a{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+@media (max-width:900px){.gift h3{font-size:22px}.gift .pair{gap:12px;margin-top:22px}.gift figcaption{font-size:14px}.go .gf{font-size:14px;margin-top:0}}
+.ct{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}footer{margin-top:128px;border-top:1px solid var(--line);padding:40px 0 56px;font-size:14px;color:var(--mut)}footer .w{display:flex;align-items:center;gap:36px}footer img{height:50px;margin-left:-10px}
+.bar{display:none}
+@media (max-width:1180px){.go b{font-size:50px}.facts dd{font-size:18px}.two h3{padding-inline:24px}.two li{margin-inline:24px;grid-template-columns:84px 1fr}.f li.hit{padding-inline:24px}.two time{font-size:23px}.way .txt{padding-left:44px}.qa div,.rg div{grid-template-columns:220px 1fr}.pick button{padding-inline:20px}}
+@media (max-width:900px){
+header{border-bottom:1px solid var(--line)}header .h{height:auto;flex-wrap:wrap;padding:8px 24px 0}header img{height:42px}nav{width:calc(100% + 48px);margin:0 -24px;padding:8px 24px 12px;gap:20px;overflow-x:auto;scrollbar-width:none;white-space:nowrap;font-size:14px}
+[id]{scroll-margin-top:36px}#way{scroll-margin-top:95px} #top{scroll-margin-top:200px}
+.hero{display:block;padding:24px 24px 22px}.hero h1{font-size:33px}.go{grid-template-columns:auto 1fr auto;gap:12px;margin-top:20px}.go b{font-size:34px}.go p{font-size:14px;line-height:1.45}.go .btn{grid-column:auto;padding:11px 14px;font-size:15px;white-space:nowrap}
+.trio{aspect-ratio:4.6/1}.trio span{font-size:13px;padding:26px 8px 5px 14px}.trio div:first-child span{padding-left:24px}
+.facts{display:block;padding-top:14px}.facts>div,.facts>div:first-child{display:grid;grid-template-columns:52px 1fr;padding:12px 24px}.facts dt{padding-top:3px}.facts dd{font-size:17px;margin:0}.facts dd br{display:none}.facts small{margin-top:3px}.facts small br{display:none}
+section{padding-top:84px}h2{font-size:27px}
+.two-col,.way,.two,.tr{grid-template-columns:minmax(0,1fr)}.two-col>*+*{margin-top:22px}.greet .big{font-size:21px}.greet .t{font-size:16px;line-height:1.85}
+.prog{margin-top:84px;padding:68px 0}.ph{display:block}.ph p{margin-top:8px}
+.pick{flex-wrap:wrap;margin-top:24px}.pick button{flex:1 1 auto;padding:11px 6px;font-size:15px;white-space:nowrap}.pick p{margin:14px 0 0;width:100%;flex:none}
+.two>div{padding:24px 0 10px}.two h3{padding-inline:20px}.two li{margin-inline:20px;grid-template-columns:74px 1fr}.f li.hit{padding-inline:20px}.two time{font-size:21px;line-height:1.3}.two h4{font-size:17px}.two .open div,.two .close div{display:block}.two .open p,.two .close p{text-align:left}
+.two li:not(.open) p em{display:block}.two li:not(.open) p em::before{display:none}
+.pic{min-height:280px}.pic p{padding-left:24px}.way .txt{padding:52px 24px 0}.route .dk{display:none}.route .mb{display:block;font-size:25px!important}.route .ft{font-size:25px!important}.route .hall{font-size:27px!important}
+.tr{gap:34px;margin-top:48px}.qa div{grid-template-columns:1fr;gap:3px}.rg div{grid-template-columns:104px 1fr}.act .btn{width:100%;padding:19px 12px}.act{margin-bottom:32px}
+footer{margin-top:84px;padding-bottom:104px}footer .w{display:block}footer p{margin-top:12px}
+.bar{display:flex;position:fixed;inset:auto 0 0;background:#fff;border-top:1px solid var(--line);z-index:8;align-items:center;justify-content:space-between;padding:10px 24px;font-size:15px}.bar .btn{background:var(--c);color:#fff;padding:11px 26px}.bar b{font-weight:600}}
+@media (min-width:600px) and (max-width:900px){.hero h1{font-size:44px}.tr{grid-template-columns:repeat(3,1fr);gap:20px}.act .btn{width:auto;padding-inline:52px}.facts dd br{display:none}}
+</style><style>@font-face{font-family:KUC;src:url(assets/fonts/KUCentennial.otf) format("opentype")}h1,h2,.greet .big,.facts dd,.go b,.two time,.two .talk h4,.two .special h4,.two .tbd h4,.tr h3,.gift h3,.why h3{font-family:KUC,Pretendard,sans-serif!important;font-weight:400!important;font-synthesis:none;letter-spacing:-.02em!important}.facts small{font-family:Pretendard}.two .open time,.two .close time,.two .break time{font-family:Pretendard!important;letter-spacing:0!important}@media (max-width:599px){.go b{font-size:29px}}</style></head><body>
+<header><div class="h"><a href="#top"><img src="assets/kumc_logo.png" alt="고려대학교의료원"></a><nav aria-label="주 메뉴"><a href="#greet">초대의 말</a><a href="#prog">프로그램</a><a href="#way">오시는 길</a><a href="#know">참석 안내</a><a href="#reg">사전등록</a></nav></div></header>
+<main id="top"><div class="hero"><h1>고려대학교의료원<br><span class="nb">A-CRO</span> 출범 심포지엄</h1><div class="go"><b class="n" data-dday>D-62</b><p data-t="hero">사전등록은 1월 중순에 시작합니다.</p><a class="btn" data-go data-t="heroBtn" href="#reg">사전등록 안내 보기</a><p class="gf"><a href="#gift">사전등록하신 분께 호의랑 키링을 한정 수량으로 드립니다</a></p></div></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><clipPath id="k1" clipPathUnits="objectBoundingBox"><path d="M0,0H1C1,.45 .97,.75 .92,1H0Z"/></clipPath><clipPath id="k2" clipPathUnits="objectBoundingBox"><path d="M.08,0H1C1,.45 .97,.75 .92,1H0C.05,.75 .08,.45 .08,0Z"/></clipPath><clipPath id="k3" clipPathUnits="objectBoundingBox"><path d="M.08,0H1V1H0C.05,.75 .08,.45 .08,0Z"/></clipPath></svg>
+<div class="trio"><div role="img" aria-label="안암병원 전경"><span>안암병원</span></div><div role="img" aria-label="구로병원 전경"><span>구로병원</span></div><div role="img" aria-label="안산병원 전경"><span>안산병원</span></div></div>
+<dl class="facts"><div><dt>일시</dt><dd class="n">2027년 2월 23일 화요일<br> 14:00–17:05<small>접수대는 13:30에 엽니다</small></dd></div>
+<div><dt>장소</dt><dd>안암병원 A관(신관)<br> 5층 메디힐홀<small>6호선 안암역 1번 출구에서 걸어서 3분</small></dd></div>
+<div><dt>대상</dt><dd>연구자와 의뢰자<small>제약, 바이오, 의료기기 의뢰자와<br> 3개 병원 연구지원 관계자 포함<b class="fee">참가비 무료, 정원 120명</b>현장등록은 잔여 좌석에 한하여 받을 예정입니다</small></dd></div>
+</dl>
+<section class="w greet" id="greet"><div class="two-col"><h2>초대의 말</h2><div class="t"><p class="big">고려대학교의료원 <span class="nb">A-CRO</span>가 첫걸음을 내딛는 자리에 여러분을 정중히 초대합니다.</p><p>고려대학교의료원은 연구자주도 임상시험의 수행 부담을 줄이고 임상연구 지원역량을 높이기 위해 <span class="nb">A-CRO</span>(Academic Clinical Research Organization)를 구축했습니다. <span class="nb">A-CRO</span>에서 연구설계, 규제 대응, 연구 운영, 데이터 관리에 필요한 전문 기능을 의료원 안에서 연결합니다.</p><p>이번 심포지엄에서 <span class="nb">A-CRO</span>의 출범을 알리고 안암, 구로, 안산병원의 연구역량과 협력방향을 소개합니다. 임상연구를 준비하는 연구자와 의뢰자 여러분의 참석을 부탁드립니다.</p><p class="by">고려대학교의료원</p></div></div></section>
+<section class="w why" id="why"><div class="two-col"><h2>들으실 내용</h2><div><div class="wy"><div><h3>연구자</h3><ul><li>연구계획서 작성, IRB, 모니터링, 데이터 관리, 결과보고서까지 <span class="nb">A-CRO</span>에서 지원하는 업무와 운영체계</li><li><span class="nb">A-CRO</span>의 출범과 앞으로의 연구자 지원 방향</li><li>식품의약품안전평가원 사전상담을 연구에 활용하는 방안</li></ul></div><div><h3>의뢰자</h3><ul><li>안암, 구로, 안산병원의 연구역량과 협력방향</li><li>다기관 임상시험 심사를 효율화하는 중앙IRB 활용방안</li><li>제품화를 준비할 때 사전상담을 활용하는 방안</li></ul></div></div></div></div></section>
+<div class="prog" id="prog"><div class="w"><div class="ph"><h2>프로그램</h2><p>순서와 시간, 연자는 변경될 수 있습니다.</p></div>
+<div class="pick" role="group" aria-label="참석 구분"><button aria-pressed="true" data-k="">전체</button><button aria-pressed="false" data-k="r">연구자</button><button aria-pressed="false" data-k="s">의뢰자</button><p role="status">참석 구분을 고르면 관련 있는 발표를 표시합니다.</p></div>
+<div class="two"><div><h3>전반 <span class="n">14:00–15:35</span></h3><ol><li class="open" data-a=""><time>14:00</time><div><h4>행사 안내 및 진행 순서 소개</h4><p>고려대학교의료원</p></div></li><li class="open" data-a=""><time>14:01</time><div><h4>축사</h4><p>의료원장 <em>변경될 수 있음</em></p></div></li><li class="open" data-a=""><time>14:04</time><div><h4>격려사</h4><p>의료원 의학연구처장 <em>변경될 수 있음</em></p></div></li><li class="open" data-a=""><time>14:07</time><div><h4>개회 및 환영사</h4><p>의료원 임상연구지원실장</p></div></li><li class="open" data-a=""><time>14:10</time><div><h4>기념사진 촬영</h4></div></li><li class="talk" data-a="r"><time>14:15</time><div><h4><span class="nb">A-CRO</span> 공식 출범 및 중장기 발전방향</h4><p>의료원 임상연구지원실장</p></div></li><li class="talk" data-a="r s"><time>14:35</time><div><h4>3개 병원별 연구역량 및 협력방향</h4><p>안암병원, 구로병원, 안산병원 <em>병원별 10분, 발표자 추후 안내</em></p></div></li><li class="talk" data-a="r"><time>15:05</time><div><h4><span class="nb">A-CRO</span> 구축·운영체계 및 기관 역량 이식</h4><p>릴라이노스 <span class="nb">이유진 대표</span></p></div></li><li class="break" data-a=""><time>15:25</time><div><h4>휴식</h4></div></li></ol></div><div><h3>후반 <span class="n">15:35–17:05</span></h3><ol><li class="tbd" data-a=""><time>15:35</time><div><h4>외부 강연 1</h4><p>연자와 주제 협의 중</p></div></li><li class="tbd" data-a=""><time>15:50</time><div><h4>외부 강연 2</h4><p>연자와 주제 협의 중</p></div></li><li class="special" data-a="s"><time>16:05</time><div><h4>의뢰자를 위한 중앙IRB 활용방안: <wbr>다기관 임상시험 심사 효율화</h4><p>한국의약품안전관리원 <span class="nb">고연숙 팀장</span> <em>특별강연</em></p></div></li><li class="special" data-a="r s"><time>16:25</time><div><h4>제품화 지원을 위한 사전상담 활용방안</h4><p>식품의약품안전평가원 사전상담과 <span class="nb">김희성 과장</span> <em>특별강연, 주제 가안</em></p></div></li><li class="close" data-a=""><time>16:45</time><div><h4>종합 질의응답</h4><p>발표자와 참석자</p></div></li><li class="close" data-a=""><time>16:55</time><div><h4>참석자 교류 및 네트워킹</h4></div></li><li class="close" data-a=""><time>17:00</time><div><h4>종료 및 정리</h4><p>고려대학교의료원</p></div></li></ol></div></div></div></div>
+<section class="way" id="way"><div class="pic" role="img" aria-label="A관 2층 GATE 1 앞 에스컬레이터"><p>A관 2층 GATE 1 앞 에스컬레이터</p></div><div class="txt"><h2>오시는 길</h2><p class="ad">서울 성북구 고려대로 73, 안암병원 A관(신관) 5층 메디힐홀</p><p class="map"><a href="https://map.naver.com/p/search/%EA%B3%A0%EB%A0%A4%EB%8C%80%ED%95%99%EA%B5%90%EC%95%88%EC%95%94%EB%B3%91%EC%9B%90" target="_blank" rel="noopener">네이버 지도</a><a href="https://map.kakao.com/link/search/%EA%B3%A0%EB%A0%A4%EB%8C%80%ED%95%99%EA%B5%90%EC%95%88%EC%95%94%EB%B3%91%EC%9B%90" target="_blank" rel="noopener">카카오맵</a><a href="https://www.google.com/maps/search/?api=1&amp;query=%EA%B3%A0%EB%A0%A4%EB%8C%80%ED%95%99%EA%B5%90%EC%95%88%EC%95%94%EB%B3%91%EC%9B%90" target="_blank" rel="noopener">구글 지도</a></p><div class="route"><svg viewBox="0 0 720 430" role="img" aria-label="A관 안에서 5층 메디힐홀로 올라가는 세 가지 길"><line class="fl" x1="64" x2="720" y1="50" y2="50"/><text class="ft" x="0" y="57">5층</text><line class="fl" x1="64" x2="720" y1="150" y2="150"/><text class="ft" x="0" y="157">4층</text><line class="fl" x1="64" x2="720" y1="250" y2="250"/><text class="ft" x="0" y="257">3층</text><line class="fl" x1="64" x2="720" y1="350" y2="350"/><text class="ft" x="0" y="357">2층</text><path class="p" d="M130 350L200 250L240 250L310 150L350 150L420 50"/><path class="p" d="M560 350V50"/><path class="p p2" d="M676 350V150H366"/>
+<circle cx="130" cy="350" r="9" fill="#960021"/><circle cx="560" cy="350" r="9" fill="#960021"/><circle cx="676" cy="350" r="9" fill="#C79A59"/>
+<rect x="380" y="24" width="222" height="52" fill="#960021"/><text x="491" y="57" text-anchor="middle" class="hall">메디힐홀</text>
+<text class="lb dk" x="92" y="386">GATE 1 에스컬레이터</text><text class="ls dk" x="92" y="410">2층에서 5층까지</text>
+<text class="lb dk" x="560" y="386" text-anchor="end">A관 4~8호기 승강기</text><text class="ls dk" x="560" y="410" text-anchor="end">5층에서 하차</text>
+<text class="lb dk" x="718" y="386" text-anchor="end">다른 승강기</text><text class="ls dk" x="718" y="410" text-anchor="end">4층에서 환승</text><text class="lb mb" x="74" y="394">에스컬레이터</text><text class="lb mb" x="572" y="394" text-anchor="end">4~8호기</text><text class="lb mb" x="720" y="394" text-anchor="end">다른 승강기</text></svg></div>
+<ul class="up"><li><b>GATE 1로 들어오시면</b><span>바로 앞 에스컬레이터를 타고 2층에서 5층까지 올라오십시오.</span></li><li><b>승강기로 오시면</b><span>A관 4, 5, 6, 7, 8호기를 타고 5층에서 내리십시오.</span></li><li><b>다른 승강기를 타셨다면</b><span>4층에서 내려 GATE 1 방향 에스컬레이터로 5층까지 올라오십시오.</span></li></ul></div></section>
+<div class="w tr"><div><h3>지하철</h3><p>6호선 안암역(안암병원) 1번 출구에서 걸어서 3분</p></div><div><h3>버스</h3><p>고려대이공대·고대병원 정류장: 273, 2115, 1111, 성북04<br>고대병원 정류장: 성북04</p></div><div><h3>자가용</h3><p>내비게이션에 ‘고려대학교안암병원’ 입력<br>주차 유료, 기본 30분 2,000원, 이후 10분마다 500원<br>주차비는 지원하지 않으니 대중교통을 이용해 주십시오</p></div></div>
+<section class="w" id="know"><div class="two-col"><h2>참석 안내</h2><dl class="qa"><div><dt>참가비가 있습니까?</dt><dd>없습니다. 무료로 참석하실 수 있습니다.</dd></div><div><dt>사전등록을 못 했는데 참석할 수 있습니까?</dt><dd>잔여 좌석에 한하여 행사 당일 접수대에서 현장등록을 받을 예정입니다.</dd></div><div><dt>몇 시까지 가면 됩니까?</dt><dd>접수대는 13:30에 열고 행사는 14:00에 시작합니다.</dd></div><div><dt>다과가 있습니까?</dt><dd>간단한 다과를 준비할 예정입니다.</dd></div><div><dt>음료를 가지고 들어갈 수 있습니까?</dt><dd>메디힐홀 안에는 생수만 가지고 들어가실 수 있습니다.</dd></div><div><dt>휠체어석이 있습니까?</dt><dd>고정석 275석과 별도로 휠체어석 3석이 있습니다.</dd></div><div><dt>발표자료를 받을 수 있습니까?</dt><dd>발표자료는 제공하지 않습니다.</dd></div><div><dt>임상시험 종사자 교육으로 인정됩니까?</dt><dd>인정되지 않습니다. 이 행사는 임상시험 종사자 교육과 관련이 없습니다.</dd></div><div><dt>어디에 문의합니까?</dt><dd>고려대학교의료원 임상연구지원팀<br><span class="nb">전화 <a class="ct" href="tel:02-3407-4072">02-3407-4072</a></span>, <span class="nb">이메일 <a class="ct" href="mailto:syh@kumc.or.kr">syh@kumc.or.kr</a></span></dd></div></dl></div></section>
+<section class="w gift" id="gift"><div class="two-col"><h2>기념품</h2><div class="t"><h3>사전등록하신 분께<br> 호의랑 키링을 드립니다</h3><p>사전등록하신 분에 한하여 한정 수량으로 한 개씩, 행사 당일에 드립니다. 두 종류 중 하나를 랜덤으로 드립니다.</p><div class="pair"><figure><img src="assets/keyring_hoodie.webp" width="900" height="861" alt="크림슨색 후드티를 입은 호랑이 인형 키링"><figcaption>호의랑 키링, 후드티</figcaption></figure><figure><img src="assets/keyring_jacket.webp" width="900" height="861" alt="귀마개를 쓰고 야구잠바를 입은 호랑이 인형 키링"><figcaption>호의랑 키링, 야구잠바</figcaption></figure></div></div></div></section>
+<section class="w reg" id="reg"><div class="two-col"><h2>사전등록</h2><div><p class="lead" data-t="lead">사전등록은 구글 설문지로 받습니다. 등록이 시작되면 이 버튼으로 설문지를 여실 수 있습니다.</p><div class="act"><button class="btn" type="button" id="go">구글 설문지로 등록</button><p role="status" data-msg></p></div>
+<dl class="rg"><div><dt>등록 시작</dt><dd><span data-t="start">2027년 1월 중순</span></dd></div><div><dt>등록 마감</dt><dd><span data-t="end">추후 안내</span></dd></div><div><dt>참가비</dt><dd>무료</dd></div><div><dt>정원</dt><dd>120명</dd></div><div><dt>현장등록</dt><dd>잔여 좌석에 한하여 행사 당일 접수대에서 받을 예정</dd></div><div><dt>작성 항목</dt><dd>성명, 소속, 연락처, 이메일, 참석 구분, 차량 이용, <span class="nb">A-CRO</span> 상담 희망 여부<br>부서와 직위는 선택</dd></div><div><dt>등록 확인</dt><dd><span data-t="confirm">확인 방법은 추후 안내</span></dd></div><div><dt>등록 취소</dt><dd><a class="ct" href="mailto:syh@kumc.or.kr">syh@kumc.or.kr</a>로 성명과 소속을 적어 보내 주십시오.</dd></div><div><dt>개인정보</dt><dd>수집과 이용 안내는 설문지에서 확인하실 수 있습니다.</dd></div><div><dt>문의</dt><dd>고려대학교의료원 임상연구지원팀<br><span class="nb">전화 <a class="ct" href="tel:02-3407-4072">02-3407-4072</a></span>, <span class="nb">이메일 <a class="ct" href="mailto:syh@kumc.or.kr">syh@kumc.or.kr</a></span></dd></div></dl></div></div></section></main>
+<footer><div class="w"><img src="assets/kumc_logo.png" alt="고려대학교의료원"><p>주최·주관 고려대학교의료원<br>고려대학교의료원 <span class="nb">A-CRO</span> 출범 심포지엄, 2027. 2. 23.(화)<br>문의 임상연구지원팀 <span class="nb">02-3407-4072</span>, syh@kumc.or.kr</p></div></footer>
+<div class="bar"><span><b class="n" data-dday>D-62</b> <span data-t="bar">1월 중순 등록 시작</span></span><a class="btn" data-go href="#reg">사전등록</a></div>
+<script>(function(){
+var now=new Date(Date.now()+9*36e5),d=Math.round((Date.UTC(2027,1,23)-Date.UTC(now.getUTCFullYear(),now.getUTCMonth(),now.getUTCDate()))/864e5);
+document.querySelectorAll('[data-dday]').forEach(function(e){e.textContent=d>0?'D-'+d:d===0?'오늘':'종료'});
+document.querySelectorAll('[role=tablist]').forEach(function(l){var t=[].slice.call(l.querySelectorAll('[role=tab]'));
+function on(b){t.forEach(function(x){var s=x===b;x.setAttribute('aria-selected',s);x.tabIndex=s?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=!s})}
+t.forEach(function(b,i){b.onclick=function(){on(b)};b.onkeydown=function(e){var k=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(k){var n=t[(i+k+t.length)%t.length];n.focus();on(n)}}})});
+var f=document.querySelector('form');if(f){f.addEventListener('submit',function(e){e.preventDefault();var m=f.querySelector('[data-msg]');m.hidden=false;m.textContent='디자인 시안이라 입력하신 내용은 저장되거나 접수되지 않습니다.'})}
+})();
+/* ===== 등록이 시작되거나 내용이 확정되면 여기만 고치면 됩니다 =====
+   FORM_URL에 구글 설문지 주소를 넣으면 화면 문구가 모두 '등록 시작 뒤' 문구로 바뀝니다. */
+var FORM_URL='';
+/* 이름: [등록 시작 전 문구, 등록 시작 뒤 문구] */
+var TEXT={
+  hero: ["사전등록은 1월 중순에 시작합니다.", "사전등록을 받고 있습니다."],
+  heroBtn: ["사전등록 안내 보기", "사전등록"],
+  bar: ["1월 중순 등록 시작", "사전등록 접수 중"],
+  lead: ["사전등록은 구글 설문지로 받습니다. 등록이 시작되면 이 버튼으로 설문지를 여실 수 있습니다.", "사전등록은 구글 설문지로 받습니다. 버튼을 누르면 설문지가 새 창에서 열립니다."],
+  start: ["2027년 1월 중순", "접수 중"],
+  end: ["추후 안내", "추후 안내"],
+  confirm: ["확인 방법은 추후 안내", "확인 방법은 추후 안내"]
+};
+/* ===== 여기까지 ===== */
+(function(){var q=function(s){return [].slice.call(document.querySelectorAll(s))},open=!!FORM_URL;
+q('[data-t]').forEach(function(e){e.textContent=TEXT[e.dataset.t][open?1:0]});
+q('[data-go]').forEach(function(a){if(open){a.href=FORM_URL;a.target='_blank';a.rel='noopener'}});
+document.getElementById('go').onclick=function(){if(open)window.open(FORM_URL,'_blank','noopener');else document.querySelector('[data-msg]').textContent=TEXT.hero[0]};
+var HIT={"r": ["14:15", "14:35", "15:05", "16:25"], "s": ["14:35", "16:05", "16:25"]},two=document.querySelector('.two'),s=document.querySelector('.pick p'),d=s.textContent,b=q('.pick button');
+b.forEach(function(x){x.onclick=function(){var k=x.dataset.k;b.forEach(function(y){y.setAttribute('aria-pressed',y===x)});two.classList.toggle('f',!!k);
+q('.two li').forEach(function(r){r.classList.toggle('hit',!!k&&r.dataset.a.split(' ').indexOf(k)>-1)});s.className=k?'on':'';s.textContent=k?'관련 발표 '+HIT[k].join(', '):d}})})();</script></body></html>
